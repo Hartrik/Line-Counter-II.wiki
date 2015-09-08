@@ -1,1 +1,0 @@
-Obsah této wiki naleznete po pravé straně.
