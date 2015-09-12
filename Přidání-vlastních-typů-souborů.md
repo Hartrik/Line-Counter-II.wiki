@@ -1,4 +1,4 @@
-Přidání dalších typů souborů není složité, stačí vytvořit soubor s názvem `file types.xml` a v něm nové typy souborů definovat. Tento soubor poté musí být umístěn v adresáři, ve kterém je program spouštěn, aby mohl být při zapnutí načten.
+Přidání dalších typů souborů není složité, stačí vytvořit soubor s názvem <code><u>file types.xml</u></code> a v něm nové typy souborů definovat. Tento soubor poté musí být umístěn v adresáři, ve kterém je program spouštěn, aby mohl být při zapnutí načten.
 
 Struktura dokumentu je popsána v [tomto souboru](https://github.com/Hartrik/Line-Counter-II/blob/master/src/cz/hartrik/linecount/analyze/supported/file%20types.xsd).
 
@@ -7,7 +7,7 @@ Dokument s výchozími typy souborů naleznete [zde](https://github.com/Hartrik/
 ### Příklad 1
 *Chci spočítat všechny soubory s příponou .mp3*
 
-Obsah souboru `file types.xml` bude následující:
+Obsah souboru <code><u>file types.xml</u></code> bude následující:
 ``` xml
 <?xml version="1.0" encoding="UTF-8" ?>
 <file-types>
@@ -23,7 +23,7 @@ Obsah souboru `file types.xml` bude následující:
 Ve výchozím nastavení filtr pro jazyk XML filtruje i několik dalších, na něm založených formátů.
 Pokud chceme tyto soubory sledovat samostatně, musíme nejprve přepsat stávající filtr.
 
-Obsah souboru `file types.xml` bude následující:
+Obsah souboru <code><u>file types.xml</u></code> bude následující:
 ``` xml
 <?xml version="1.0" encoding="UTF-8" ?>
 <file-types>
