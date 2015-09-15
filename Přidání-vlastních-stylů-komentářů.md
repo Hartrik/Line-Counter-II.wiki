@@ -7,8 +7,6 @@ Výchozí styly komentářů naleznete [zde](https://github.com/Hartrik/Line-Cou
 #### Příklad
 Takto by mohl vypadat obsah souboru <code><u>comment styles.xml</u></code> s vlastními styly komentářů pro jazyk PHP.
 
-*(Jazyk PHP je mezi výchozími styly)*
-
 ``` xml
 <?xml version="1.0" encoding="UTF-8" ?>
 <comment-styles>
@@ -33,7 +31,7 @@ Obsah souboru <code><u>file types.xml</u>
 ``` xml
 <?xml version="1.0" encoding="UTF-8" ?>
 <file-types>
-    <file-type name="PHP: Hypertext Preprocessor" type="SOURCE" comment-style="PHP">
+    <file-type name="PHP Hypertext Preprocessor" type="SOURCE" comment-style="PHP">
         <filter regex=".*\.php$" />
     </file-type>
 </file-types>
